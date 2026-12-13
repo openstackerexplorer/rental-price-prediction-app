@@ -13,13 +13,13 @@ model = load_model()
 
 # Streamlit UI for Price Prediction
 st.title("Airbnb Rental Price Prediction App")
-st.write("This tool predicts the price of an Airbnb listing based on the property details.")
+st.write("This tool predicts the price of an Airbnb listing based on the property details such as House bedrooms etc.")
 
 st.subheader("Enter the listing details:")
 
 # Collect user input
 room_type = st.selectbox("Room Type", ["Entire home/apt", "Private room", "Shared room"])
-accommodates = st.number_input("Accommodates (Number of guests)", min_value=1, value=2)
+accommodates = st.number_input("Accommodates (Number of guests)", min_value=1, value=4)
 bathrooms = st.number_input("Bathrooms", min_value=1, step=1, value=2)
 cancellation_policy = st.selectbox("Cancellation Policy (kind of cancellation policy)", ["strict", "flexible", "moderate"])
 cleaning_fee = st.selectbox("Cleaning Fee Charged?", ["True", "False"])
